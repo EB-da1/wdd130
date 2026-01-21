@@ -12,9 +12,12 @@ header {
     color: var(--accent2-color);
     height: 200px;
     font-size: large;
-    font-family: var(--heading-font
-    );
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight:bolder;
     padding: 5px;
+    display: grid;
+    grid-template-columns: 2fr 4fr;
+    align-items: center;
 }
 
 header img {
@@ -31,7 +34,7 @@ header img {
 
 body {
     font-family: var(--body-font);
-    font-style: italic;
+    font-style: initial;
     color: var(--secondary-color);    
 }
 
@@ -45,6 +48,31 @@ nav, p, section, article {
     margin: 16px;
     padding: 0;
     font-family: 'Courier New', Courier, monospace;
+}
+
+.navigation {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.navigation li {
+    flex: 1 1 auto
+}
+
+.navigation a {
+    display: block;
+    
+    padding: 20px;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.navigation a:hover {
+    color: orangered;
+    text-decoration: underline;
 }
 
 .socialmedia a {
@@ -106,3 +134,22 @@ h2 {
     padding: 15px;
     background-color: var(--primary-color) ;
 }
+
+.grid-section {
+    padding: 20px;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr;
+    grid-gap: 10px;
+    max-width: 1200px;
+}
+
+.left-column, .right-column {
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: #023040;
+    margin-top: 60px;
+}
+
+
